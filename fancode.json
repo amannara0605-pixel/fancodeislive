@@ -1,17 +1,439 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060039-HHR 1798360574 752140130</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+{
+    "name": "Fancode Live Matches Data in Json",
+    "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
+    "last update time": "09:01:14 PM 27-12-2026",
+    "matches": [
+        {
+            "event_category": "Cricket",
+            "match_id": 4250961,
+            "title": "Australia vs New Zealand (New Zealand tour of Australia, 2026-27)",
+            "match_name": "Australia vs New Zealand",
+            "event_name": "New Zealand tour of Australia, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
+            "team_1": "Australia",
+            "team_2": "New Zealand",
+            "status": "PAUSED",
+            "startTime": "05:00:00 AM 26-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4248716,
+            "title": "Al-Nassr FC vs Al Wasl F.C. (AFC Champions League Elite 2026-27)",
+            "match_name": "Al-Nassr FC vs Al Wasl F.C.",
+            "event_name": "AFC Champions League Elite 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4248716_53053_ANF_AWS_fc-Web.jpg",
+            "team_1": "Al-Nassr FC",
+            "team_2": "Al Wasl F.C.",
+            "status": "UPCOMING",
+            "startTime": "09:30:00 PM 27-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251281,
+            "title": "Brisbane Heat vs Adelaide Strikers (Big Bash League, 2026-27)",
+            "match_name": "Brisbane Heat vs Adelaide Strikers",
+            "event_name": "Big Bash League, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251281_53175_HEA_STR_fc-web_1797426126262.jpg",
+            "team_1": "Brisbane Heat",
+            "team_2": "Adelaide Strikers",
+            "status": "UPCOMING",
+            "startTime": "01:45:00 PM 28-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251691,
+            "title": "ACME vs Walton (BCB D3 Trophy T20 2026-27)",
+            "match_name": "ACME vs Walton",
+            "event_name": "BCB D3 Trophy T20 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251691_53196_ACM_WAL_fc-Web.jpg",
+            "team_1": "ACME",
+            "team_2": "Walton",
+            "status": "UPCOMING",
+            "startTime": "12:00:00 PM 28-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251692,
+            "title": "Fortune vs Seven Rings (BCB D3 Trophy T20 2026-27)",
+            "match_name": "Fortune vs Seven Rings",
+            "event_name": "BCB D3 Trophy T20 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251692_53196_FRT_SER_fc-Web.jpg",
+            "team_1": "Fortune",
+            "team_2": "Seven Rings",
+            "status": "UPCOMING",
+            "startTime": "05:30:00 PM 28-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249883,
+            "title": "Sydney FC vs Macarthur (A-League 2026-27)",
+            "match_name": "Sydney FC vs Macarthur",
+            "event_name": "A-League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249883_53101_SYD_MAC_fc-Web_1792223293132.jpg",
+            "team_1": "Sydney FC",
+            "team_2": "Macarthur",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 PM 28-12-2026"
+        },
+        {
+            "event_category": "Golf",
+            "match_id": 4251246,
+            "title": "BOS vs DET vs  SoFi Center, Florida (TGL Season 3)",
+            "match_name": "BOS vs DET",
+            "event_name": "TGL Season 3",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251246_53173_TGL_LOC_FC-Web.png",
+            "team_1": "BOS vs DET",
+            "team_2": " SoFi Center, Florida",
+            "status": "UPCOMING",
+            "startTime": "11:30:00 PM 27-12-2026"
+        },
+        {
+            "event_category": "Golf",
+            "match_id": 4251247,
+            "title": "JUP vs LA vs SoFi Center, Florida (TGL Season 3)",
+            "match_name": "JUP vs LA",
+            "event_name": "TGL Season 3",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251247_53173_TGL_LOC_FC-Web.png",
+            "team_1": "JUP vs LA",
+            "team_2": "SoFi Center, Florida",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 28-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251282,
+            "title": "Hobart Hurricanes vs Melbourne Stars (Big Bash League, 2026-27)",
+            "match_name": "Hobart Hurricanes vs Melbourne Stars",
+            "event_name": "Big Bash League, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251282_53175_HUR_STA_fc-web_1797426126438.jpg",
+            "team_1": "Hobart Hurricanes",
+            "team_2": "Melbourne Stars",
+            "status": "UPCOMING",
+            "startTime": "01:45:00 PM 29-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251693,
+            "title": "Blue Star vs Citizens Bank (BCB D3 Trophy T20 2026-27)",
+            "match_name": "Blue Star vs Citizens Bank",
+            "event_name": "BCB D3 Trophy T20 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251693_53196_CIB_BLS_fc-Web.jpg",
+            "team_1": "Blue Star",
+            "team_2": "Citizens Bank",
+            "status": "UPCOMING",
+            "startTime": "12:00:00 PM 29-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251694,
+            "title": "ACME vs Fortune (BCB D3 Trophy T20 2026-27)",
+            "match_name": "ACME vs Fortune",
+            "event_name": "BCB D3 Trophy T20 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251694_53196_ACM_FRT_fc-Web.jpg",
+            "team_1": "ACME",
+            "team_2": "Fortune",
+            "status": "UPCOMING",
+            "startTime": "05:30:00 PM 29-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249884,
+            "title": "Melbourne Victory vs Wellington Phoenix (A-League 2026-27)",
+            "match_name": "Melbourne Victory vs Wellington Phoenix",
+            "event_name": "A-League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249884_53101_MLV_WEL_fc-Web_1792223293273.jpg",
+            "team_1": "Melbourne Victory",
+            "team_2": "Wellington Phoenix",
+            "status": "UPCOMING",
+            "startTime": "02:15:00 PM 29-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4250033,
+            "title": "Wrexham A.F.C. vs Blackburn Rovers F.C. (EFL Championship 2026-27)",
+            "match_name": "Wrexham A.F.C. vs Blackburn Rovers F.C.",
+            "event_name": "EFL Championship 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250033_52993_WRX_BLK_fc-web.jpg",
+            "team_1": "Wrexham A.F.C.",
+            "team_2": "Blackburn Rovers F.C.",
+            "status": "UPCOMING",
+            "startTime": "11:30:00 PM 29-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4250034,
+            "title": "Southampton F.C. vs West Ham United (EFL Championship 2026-27)",
+            "match_name": "Southampton F.C. vs West Ham United",
+            "event_name": "EFL Championship 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250034_52993_SOU_WHU_fc-web.jpg",
+            "team_1": "Southampton F.C.",
+            "team_2": "West Ham United",
+            "status": "UPCOMING",
+            "startTime": "01:45:00 AM 30-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251283,
+            "title": "Perth Scorchers vs Sydney Thunder (Big Bash League, 2026-27)",
+            "match_name": "Perth Scorchers vs Sydney Thunder",
+            "event_name": "Big Bash League, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251283_53175_SCO_THU_fc-web_1797426126336.jpg",
+            "team_1": "Perth Scorchers",
+            "team_2": "Sydney Thunder",
+            "status": "UPCOMING",
+            "startTime": "01:45:00 PM 30-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251695,
+            "title": "Seven Rings vs Walton (BCB D3 Trophy T20 2026-27)",
+            "match_name": "Seven Rings vs Walton",
+            "event_name": "BCB D3 Trophy T20 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251695_53196_SER_WAL_fc-Web.jpg",
+            "team_1": "Seven Rings",
+            "team_2": "Walton",
+            "status": "UPCOMING",
+            "startTime": "05:30:00 PM 30-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249885,
+            "title": "Brisbane Roar vs Perth Glory (A-League 2026-27)",
+            "match_name": "Brisbane Roar vs Perth Glory",
+            "event_name": "A-League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249885_53101_BRB_PG_fc-Web_1792223292512.jpg",
+            "team_1": "Brisbane Roar",
+            "team_2": "Perth Glory",
+            "status": "UPCOMING",
+            "startTime": "02:10:00 PM 30-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251284,
+            "title": "Adelaide Strikers vs Melbourne Stars (Big Bash League, 2026-27)",
+            "match_name": "Adelaide Strikers vs Melbourne Stars",
+            "event_name": "Big Bash League, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251284_53175_STR_STA_fc-web_1797426126390.jpg",
+            "team_1": "Adelaide Strikers",
+            "team_2": "Melbourne Stars",
+            "status": "UPCOMING",
+            "startTime": "01:45:00 PM 31-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251696,
+            "title": "Citizens Bank vs Fortune (BCB D3 Trophy T20 2026-27)",
+            "match_name": "Citizens Bank vs Fortune",
+            "event_name": "BCB D3 Trophy T20 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251696_53196_CIB_FRT_fc-Web.jpg",
+            "team_1": "Citizens Bank",
+            "team_2": "Fortune",
+            "status": "UPCOMING",
+            "startTime": "12:00:00 PM 31-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251697,
+            "title": "Blue Star vs ACME (BCB D3 Trophy T20 2026-27)",
+            "match_name": "Blue Star vs ACME",
+            "event_name": "BCB D3 Trophy T20 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251697_53196_ACM_BLS_fc-Web.jpg",
+            "team_1": "Blue Star",
+            "team_2": "ACME",
+            "status": "UPCOMING",
+            "startTime": "05:30:00 PM 31-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249886,
+            "title": "Central Coast Mariners vs Melbourne City (A-League 2026-27)",
+            "match_name": "Central Coast Mariners vs Melbourne City",
+            "event_name": "A-League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249886_53101_CCM_MLC_fc-Web_1792223294793.jpg",
+            "team_1": "Central Coast Mariners",
+            "team_2": "Melbourne City",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 PM 31-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4251006,
+            "title": "Al-Ittihad vs Al-Taawoun FC (Roshn Saudi League 2026-2027)",
+            "match_name": "Al-Ittihad vs Al-Taawoun FC",
+            "event_name": "Roshn Saudi League 2026-2027",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251006_53025_ITT_ALTW_FC-Web_1795077037021.png",
+            "team_1": "Al-Ittihad",
+            "team_2": "Al-Taawoun FC",
+            "status": "UPCOMING",
+            "startTime": "10:30:00 PM 31-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251285,
+            "title": "Melbourne Renegades vs Sydney Sixers (Big Bash League, 2026-27)",
+            "match_name": "Melbourne Renegades vs Sydney Sixers",
+            "event_name": "Big Bash League, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251285_53175_REN_SIX_fc-web_1797426126522.jpg",
+            "team_1": "Melbourne Renegades",
+            "team_2": "Sydney Sixers",
+            "status": "UPCOMING",
+            "startTime": "10:30:00 AM 01-01-2027"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251286,
+            "title": "Brisbane Heat vs Hobart Hurricanes (Big Bash League, 2026-27)",
+            "match_name": "Brisbane Heat vs Hobart Hurricanes",
+            "event_name": "Big Bash League, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251286_53175_HEA_HUR_fc-web_1797426126413.jpg",
+            "team_1": "Brisbane Heat",
+            "team_2": "Hobart Hurricanes",
+            "status": "UPCOMING",
+            "startTime": "01:45:00 PM 01-01-2027"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251698,
+            "title": "Citizens Bank vs Walton (BCB D3 Trophy T20 2026-27)",
+            "match_name": "Citizens Bank vs Walton",
+            "event_name": "BCB D3 Trophy T20 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251698_53196_CIB_WAL_fc-Web.jpg",
+            "team_1": "Citizens Bank",
+            "team_2": "Walton",
+            "status": "UPCOMING",
+            "startTime": "01:15:00 PM 01-01-2027"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249887,
+            "title": "Auckland vs Adelaide United (A-League 2026-27)",
+            "match_name": "Auckland vs Adelaide United",
+            "event_name": "A-League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249887_53101_AFC_ADL_fc-Web_1792223294713.jpg",
+            "team_1": "Auckland",
+            "team_2": "Adelaide United",
+            "status": "UPCOMING",
+            "startTime": "09:30:00 AM 01-01-2027"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249888,
+            "title": "Western Sydney Wanderers vs Macarthur (A-League 2026-27)",
+            "match_name": "Western Sydney Wanderers vs Macarthur",
+            "event_name": "A-League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249888_53101_SYW_MAC_fc-Web_1792223292310.jpg",
+            "team_1": "Western Sydney Wanderers",
+            "team_2": "Macarthur",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 PM 01-01-2027"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4250035,
+            "title": "Millwall F.C. vs Wolverhampton Wanderers F.C. (EFL Championship 2026-27)",
+            "match_name": "Millwall F.C. vs Wolverhampton Wanderers F.C.",
+            "event_name": "EFL Championship 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250035_52993_MLW_WOL_fc-web.jpg",
+            "team_1": "Millwall F.C.",
+            "team_2": "Wolverhampton Wanderers F.C.",
+            "status": "UPCOMING",
+            "startTime": "06:00:00 PM 01-01-2027"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251699,
+            "title": "Seven Rings vs Blue Star (BCB D3 Trophy T20 2026-27)",
+            "match_name": "Seven Rings vs Blue Star",
+            "event_name": "BCB D3 Trophy T20 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251699_53196_SER_BLS_fc-Web.jpg",
+            "team_1": "Seven Rings",
+            "team_2": "Blue Star",
+            "status": "UPCOMING",
+            "startTime": "06:15:00 PM 01-01-2027"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4251008,
+            "title": "Neom SC vs Al-Ahli Saudi FC (Roshn Saudi League 2026-2027)",
+            "match_name": "Neom SC vs Al-Ahli Saudi FC",
+            "event_name": "Roshn Saudi League 2026-2027",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251008_53025_NEOM_AAS_FC-Web_1795077036378.png",
+            "team_1": "Neom SC",
+            "team_2": "Al-Ahli Saudi FC",
+            "status": "UPCOMING",
+            "startTime": "07:30:00 PM 01-01-2027"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4250036,
+            "title": "Wrexham A.F.C. vs Bolton Wanderers (EFL Championship 2026-27)",
+            "match_name": "Wrexham A.F.C. vs Bolton Wanderers",
+            "event_name": "EFL Championship 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250036_52993_WRX_BOL_fc-web.jpg",
+            "team_1": "Wrexham A.F.C.",
+            "team_2": "Bolton Wanderers",
+            "status": "UPCOMING",
+            "startTime": "08:30:00 PM 01-01-2027"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4250004,
+            "title": "Accrington Stanley vs Shrewsbury Town (League Two 2026-27)",
+            "match_name": "Accrington Stanley vs Shrewsbury Town",
+            "event_name": "League Two 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/Mini_Match_Card-2.png",
+            "team_1": "Accrington Stanley",
+            "team_2": "Shrewsbury Town",
+            "status": "UPCOMING",
+            "startTime": "08:30:00 PM 01-01-2027"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4251009,
+            "title": "Al-Nassr FC vs Al Hilal SFC (Roshn Saudi League 2026-2027)",
+            "match_name": "Al-Nassr FC vs Al Hilal SFC",
+            "event_name": "Roshn Saudi League 2026-2027",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251009_53025_ANF_AHS_FC-Web_1795077036246.png",
+            "team_1": "Al-Nassr FC",
+            "team_2": "Al Hilal SFC",
+            "status": "UPCOMING",
+            "startTime": "10:00:00 PM 01-01-2027"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4250037,
+            "title": "Burnley vs Sheffield United F.C. (EFL Championship 2026-27)",
+            "match_name": "Burnley vs Sheffield United F.C.",
+            "event_name": "EFL Championship 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250037_52993_BUR_SHF_fc-web.jpg",
+            "team_1": "Burnley",
+            "team_2": "Sheffield United F.C.",
+            "status": "UPCOMING",
+            "startTime": "11:00:00 PM 01-01-2027"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251287,
+            "title": "Sydney Thunder vs Perth Scorchers (Big Bash League, 2026-27)",
+            "match_name": "Sydney Thunder vs Perth Scorchers",
+            "event_name": "Big Bash League, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251287_53175_THU_SCO_fc-web_1797426127829.jpg",
+            "team_1": "Sydney Thunder",
+            "team_2": "Perth Scorchers",
+            "status": "UPCOMING",
+            "startTime": "01:45:00 PM 02-01-2027"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249889,
+            "title": "Wellington Phoenix vs Newcastle Jets (A-League 2026-27)",
+            "match_name": "Wellington Phoenix vs Newcastle Jets",
+            "event_name": "A-League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249889_53101_WEL_NJ_fc-Web_1792223292705.jpg",
+            "team_1": "Wellington Phoenix",
+            "team_2": "Newcastle Jets",
+            "status": "UPCOMING",
+            "startTime": "09:30:00 AM 02-01-2027"
+        }
+    ]
+}
